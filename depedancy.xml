@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<dependencies>
+    <dependency>
+        <groupId>com.example</groupId>
+        <artifactId>demo</artifactId>
+        <version>1.0</version>
+    </dependency>
+</dependencies>
